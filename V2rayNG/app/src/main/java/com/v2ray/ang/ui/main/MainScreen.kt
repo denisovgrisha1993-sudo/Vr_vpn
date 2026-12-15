@@ -338,7 +338,7 @@ fun MainScreen(
                                                 scope.launch(Dispatchers.IO) {
                                                     var connection: HttpURLConnection? = null
                                                     try {
-                                                        val url = URL("http://213.176.95.227:8080/api/auth?code=$pin")
+                                                        val url = URL("http://45.9.122.152:8080/api/auth?code=$pin")
                                                         connection = (url.openConnection() as HttpURLConnection).apply {
                                                             requestMethod = "GET"
                                                             connectTimeout = 8000
