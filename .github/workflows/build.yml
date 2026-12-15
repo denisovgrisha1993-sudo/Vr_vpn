@@ -15,9 +15,6 @@ jobs:
           submodules: 'recursive'
           fetch-depth: '0'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install NDK
         run: |
           echo "y" | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --install "ndk;29.0.14206865"
@@ -47,7 +44,7 @@ jobs:
           popd
 
       - name: Download libv2ray
-        uses: robinraju/release-downloader@v1.14
+        uses: robinraju/release-downloader@v1.13
         with:
           repository: '2dust/AndroidLibXrayLite'
           tag: ${{ env.CURRENT_TAG }}
