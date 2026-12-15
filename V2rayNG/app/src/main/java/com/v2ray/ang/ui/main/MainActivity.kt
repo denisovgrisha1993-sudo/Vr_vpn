@@ -324,7 +324,7 @@ class MainActivity : HelperBaseComponentActivity() {
         toast("🔄 Подключение к серверу...")
         lifecycleScope.launch(Dispatchers.IO) {
             val cleanPin = pinCode.trim().replace(" ", "").replace("-", "")
-            val serverUrl = "http://213.176.95.227:8080/api/auth?code=$cleanPin"
+            val serverUrl = "http://45.9.122.152:8080/api/auth?code=$cleanPin"
             var connection: HttpURLConnection? = null
 
             try {
